@@ -7,53 +7,53 @@
 ## Pages
 
 ### Home
-https://liora-s-bakery-d7f69b46.zappy5.app
+https://example.com
 Discover liora&#39;s bakery, where every homemade cookie is crafted with whole foods bakery love. Taste the warmth of handcrafted perfection. Order your batch today!
 
 ### Our Craft
-https://liora-s-bakery-d7f69b46.zappy5.app/our-craft
+https://example.com/our-craft
 Explore our craft where giant food bakery heritage meets home-kitchen magic. See how simple, whole ingredients become irresistible cookies. Dive into our process!
 
 ### Gallery
-https://liora-s-bakery-d7f69b46.zappy5.app/gallery
+https://example.com/gallery
 Browse our gallery of golden, gooey creations that rival any food lion bakery. Each photo captures the soul of home baking. Get inspired to taste the difference!
 
 ### About Liora
-https://liora-s-bakery-d7f69b46.zappy5.app/about
+https://example.com/about
 Learn about Liora, whose sugar daddy&#39;s bakery passion turns home ovens into flavor havens. Discover the story that makes every cookie personal. Join our family!
 
 ### Contact
-https://liora-s-bakery-d7f69b46.zappy5.app/contact
+https://example.com/contact
 Ready for cookies that taste like a whole foods bakery hug? Reach out to liora&#39;s bakery for custom orders or just to say hello. Let&#39;s bake memories together!
 
 ### Products
-https://liora-s-bakery-d7f69b46.zappy5.app/products
+https://example.com/products
 Our Products - liora's bakery
 
 ### Product Detail
-https://liora-s-bakery-d7f69b46.zappy5.app/product/:slug
+https://example.com/product/:slug
 Product Details - liora's bakery
 
 ### Category
-https://liora-s-bakery-d7f69b46.zappy5.app/category/:slug
+https://example.com/category/:slug
 Products - liora's bakery
 
 ### Thank You | Liora's Bakery
-https://liora-s-bakery-d7f69b46.zappy5.app/thank-you
+https://example.com/thank-you
 liora's bakery - Thank You | Liora's Bakery
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://liora-s-bakery-d7f69b46.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://liora-s-bakery-d7f69b46.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://liora-s-bakery-d7f69b46.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -82,8 +82,8 @@ Food & Bakery
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://liora-s-bakery-d7f69b46.zappy5.app/sitemap.xml
-- Robots: https://liora-s-bakery-d7f69b46.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://liora-s-bakery-d7f69b46.zappy5.app/llms-full.txt
-- Products (JSON): https://liora-s-bakery-d7f69b46.zappy5.app/products.json
-- Products (Google Merchant RSS): https://liora-s-bakery-d7f69b46.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
