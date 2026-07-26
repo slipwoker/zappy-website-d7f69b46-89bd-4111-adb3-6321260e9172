@@ -60,7 +60,13 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-_No products are currently configured._
+**Total active products: 1**
+
+### עוגיות טחינה
+https://example.com/product/avgyvt-tchynh-q3tnnc
+- Price: 0.00 USD
+- Availability: In stock
+- Image: https://example.com/assets/image-product-image-1785064004073-cxhqwd.webp
 
 ---
 

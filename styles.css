@@ -11097,6 +11097,13 @@ div[id*="mic-access-tool-box"] button[class*="reset"] * {
 ._access-icon {
   display: flex !important;
 }
+/* Batch: Hide all product prices across the entire site */
+.products-section .price { display: none !important; }
+.featured-products-section .price { display: none !important; }
+.products-section .product-price { display: none !important; }
+.featured-products-section .product-price { display: none !important; }
+.products-section [class*="price"] { display: none !important; }
+.featured-products-section [class*="price"] { display: none !important; }
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,

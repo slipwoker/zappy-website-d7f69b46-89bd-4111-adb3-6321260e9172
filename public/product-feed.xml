@@ -4,6 +4,18 @@
     <title>liora&apos;s bakery</title>
     <link>https://example.com</link>
     <description>Product feed for liora&apos;s bakery</description>
-    <lastBuildDate>Sun, 26 Jul 2026 10:40:02 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 26 Jul 2026 11:12:22 GMT</lastBuildDate>
+    <item>
+      <g:id>287c1089-1ed3-4c53-bba8-bcc6a88a26eb</g:id>
+      <g:title>עוגיות טחינה</g:title>
+      <g:description>עוגיות טחינה</g:description>
+      <g:link>https://example.com/product/avgyvt-tchynh-q3tnnc</g:link>
+      <g:image_link>https://example.com/assets/image-product-image-1785064004073-cxhqwd.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>0.00 USD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>liora&apos;s bakery</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
   </channel>
 </rss>
