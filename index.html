@@ -780,13 +780,13 @@ body:has(.zappy-announcement-bar) .navbar:not(.zappy-catalog-menu):not(.mobile-s
     </div>
   
 <script>window.ZAPPY_PRODUCTS_LISTING_PATH = "/products";</script>
-<script>window.ZAPPY_WEBSITE_ID = "d7f69b46-89bd-4111-adb3-6321260e9172";window.ZAPPY_API_BASE = "https://api.zappy5.com"</script><a class="skip-link" href="#main">Skip to main content</a>
+<script>window.ZAPPY_WEBSITE_ID = "d7f69b46-89bd-4111-adb3-6321260e9172";window.ZAPPY_API_BASE = (window.location.pathname.includes('/preview') ? window.location.origin : "https://api.zappy5.com");</script><a class="skip-link" href="#main">Skip to main content</a>
   <nav class="navbar">
   <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
-    <svg style="display:block !important" class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+    <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
       <path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
     </svg>
-    <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display:none !important">
+    <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display: none;">
       <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
     </svg>
   </button>
@@ -1293,16 +1293,16 @@ body:has(.zappy-announcement-bar) .navbar:not(.zappy-catalog-menu):not(.mobile-s
 </script>
   
   <main id="main">
-    <section data-band-index="0" class="home-hero-section" data-layout-spec="Home-hero" data-hero-treatment="fade-bleed" style="--hero-fade-color: #F0E8DC;" data-hero-type="fullscreen-scrim">
-  <img loading="eager" fetchpriority="high" class="hero-fade-img" data-hero-bg="true" data-placeholder="home-hero-image-1" data-context="Warm morning light on a rustic wooden table, a ceramic plate of homemade chocolate chip and oatmeal cookies, a folded linen cloth in oatmeal beige, scattered brown sugar crystals, a vanilla pod, soft shadows, shallow depth of field, the subject composed toward the right side of the frame with empty space on the left fading into a solid oatmeal beige tone." width="1200" height="600" src="/assets/site-image-home-hero-image-1.webp" alt="Homemade cookies on a ceramic plate with linen cloth and vanilla pod" decoding="async" />
+    <section data-band-index="0" class="home-hero-section" data-layout-spec="Home-hero" data-hero-treatment="fade-bleed" style="--hero-fade-color: #F0E8DC;" data-hero-type="fullscreen-scrim" id="home-hero-section">
+  <img loading="eager" fetchpriority="high" class="hero-fade-img" data-hero-bg="true" data-placeholder="home-hero-image-1" data-context="Warm morning light on a rustic wooden table, a ceramic plate of homemade chocolate chip and oatmeal cookies, a folded linen cloth in oatmeal beige, scattered brown sugar crystals, a vanilla pod, soft shadows, shallow depth of field, the subject composed toward the right side of the frame with empty space on the left fading into a solid oatmeal beige tone." width="1200" height="600" src="/assets/site-image-home-hero-image-1.webp" alt="Homemade cookies on a ceramic plate with linen cloth and vanilla pod" data-hero-background="true" data-element-type="image" data-element-id="img-1785062396737-lzkvx8xca" decoding="async" />
 
   <div class="home-hero-section__fade-content hero-fade-content">
     <p class="home-hero-section__eyebrow">Welcome to Liora's Bakery</p>
-    <h1 class="home-hero-section__heading display-xl">Homemade cookies, baked with a personal touch.</h1>
+    <h1 class="home-hero-section__heading display-xl" style="text-align: end;">עוגיות ביתיות וטרייות</h1>
     <h3 class="home-hero-section__subtitle">Small-batch cookies made in a home kitchen with warm ingredients, gentle flavors, and care in every imperfect edge.</h3>
     <div class="home-hero-section__cta-row">
-      <a href="#contact" class="home-hero-section__btn home-hero-section__btn--primary btn-primary">Contact Liora</a>
-      <a href="#story" class="home-hero-section__btn home-hero-section__btn--secondary btn-secondary">See the baking story</a>
+      <a href="#contact" class="home-hero-section__btn home-hero-section__btn--primary btn-primary" data-element-type="button" data-element-id="btn-1785062396735-f1kr0bt7a" data-native-element="true">Contact Liora</a>
+      <a href="#story" class="home-hero-section__btn home-hero-section__btn--secondary btn-secondary" data-element-type="button" data-element-id="btn-1785062396735-cmkjk15qt" data-native-element="true">See the baking story</a>
     </div>
   </div>
 
